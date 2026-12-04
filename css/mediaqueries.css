@@ -1,0 +1,59 @@
+@Media  (min-width: 768px){
+.site-header
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.brand
+{
+    margin-bottom: 0;
+}
+.quick-info
+{
+    flex-direction: row;
+}
+.quick-info article
+{
+    flex: 1;
+}
+.featured
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.featured > .eyebrow,
+.featured > h2
+{
+    width: 100%;
+}
+.food-card
+{
+    width: calc(50% - 10px);
+}
+.practical
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.practical > .eyebrow,
+.practical > h2
+{
+width: 100%;
+}
+.practical article
+{
+    flex: 1;
+    margin-bottom: 0;
+}
+  }
+
+@media (min-widht: 1024px)
+{
+.site-header
+{
+    padding: 18px 60px;
+}
+}
